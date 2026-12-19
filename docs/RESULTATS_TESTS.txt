@@ -1,0 +1,47 @@
+test_caractere_inconnu (tests.test_algomini.TestErreursLexicales.test_caractere_inconnu) ... ok
+test_chaine_non_fermee (tests.test_algomini.TestErreursLexicales.test_chaine_non_fermee) ... ok
+test_commentaire_non_ferme (tests.test_algomini.TestErreursLexicales.test_commentaire_non_ferme) ... ok
+test_plusieurs_erreurs (tests.test_algomini.TestErreursLexicales.test_plusieurs_erreurs) ... ok
+test_position_exacte (tests.test_algomini.TestErreursLexicales.test_position_exacte) ... ok
+test_reel_mal_forme (tests.test_algomini.TestErreursLexicales.test_reel_mal_forme) ... ok
+test_avertissement_variable_non_initialisee (tests.test_algomini.TestErreursSemantiques.test_avertissement_variable_non_initialisee) ... ok
+test_comparaison_types_differents (tests.test_algomini.TestErreursSemantiques.test_comparaison_types_differents) ... ok
+test_condition_non_booleenne (tests.test_algomini.TestErreursSemantiques.test_condition_non_booleenne) ... ok
+test_division_par_zero (tests.test_algomini.TestErreursSemantiques.test_division_par_zero) ... ok
+test_double_declaration (tests.test_algomini.TestErreursSemantiques.test_double_declaration) ... ok
+test_entier_vers_reel_autorise (tests.test_algomini.TestErreursSemantiques.test_entier_vers_reel_autorise) ... ok
+test_exemple_fourni (tests.test_algomini.TestErreursSemantiques.test_exemple_fourni) ... ok
+test_lire_variable_non_declaree (tests.test_algomini.TestErreursSemantiques.test_lire_variable_non_declaree) ... ok
+test_non_sur_entier (tests.test_algomini.TestErreursSemantiques.test_non_sur_entier) ... ok
+test_operation_invalide (tests.test_algomini.TestErreursSemantiques.test_operation_invalide) ... ok
+test_pas_de_cascade (tests.test_algomini.TestErreursSemantiques.test_pas_de_cascade) ... ok
+test_portee_bloc (tests.test_algomini.TestErreursSemantiques.test_portee_bloc) ... ok
+test_reel_vers_entier_interdit (tests.test_algomini.TestErreursSemantiques.test_reel_vers_entier_interdit) ... ok
+test_type_incompatible_affectation (tests.test_algomini.TestErreursSemantiques.test_type_incompatible_affectation) ... ok
+test_type_incompatible_initialisation (tests.test_algomini.TestErreursSemantiques.test_type_incompatible_initialisation) ... ok
+test_variable_non_declaree (tests.test_algomini.TestErreursSemantiques.test_variable_non_declaree) ... ok
+test_accolade_en_trop (tests.test_algomini.TestErreursSyntaxiques.test_accolade_en_trop) ... ok
+test_bloc_non_ferme (tests.test_algomini.TestErreursSyntaxiques.test_bloc_non_ferme) ... ok
+test_condition_sans_parenthese (tests.test_algomini.TestErreursSyntaxiques.test_condition_sans_parenthese) ... ok
+test_declaration_sans_nom (tests.test_algomini.TestErreursSyntaxiques.test_declaration_sans_nom) ... ok
+test_deux_nombres_de_suite (tests.test_algomini.TestErreursSyntaxiques.test_deux_nombres_de_suite) ... ok
+test_double_egal (tests.test_algomini.TestErreursSyntaxiques.test_double_egal) ... ok
+test_operateur_en_fin (tests.test_algomini.TestErreursSyntaxiques.test_operateur_en_fin) ... ok
+test_parenthese_manquante (tests.test_algomini.TestErreursSyntaxiques.test_parenthese_manquante) ... ok
+test_plusieurs_erreurs_signalees (tests.test_algomini.TestErreursSyntaxiques.test_plusieurs_erreurs_signalees) ... ok
+test_point_virgule_manquant (tests.test_algomini.TestErreursSyntaxiques.test_point_virgule_manquant) ... ok
+test_type_manquant (tests.test_algomini.TestErreursSyntaxiques.test_type_manquant) ... ok
+test_boucle (tests.test_algomini.TestProgrammesValides.test_boucle) ... ok
+test_commentaires_et_chaines (tests.test_algomini.TestProgrammesValides.test_commentaires_et_chaines) ... ok
+test_conditions (tests.test_algomini.TestProgrammesValides.test_conditions) ... ok
+test_declarations_et_affectations (tests.test_algomini.TestProgrammesValides.test_declarations_et_affectations) ... ok
+test_entree_sortie (tests.test_algomini.TestProgrammesValides.test_entree_sortie) ... ok
+test_exemples_fournis (tests.test_algomini.TestProgrammesValides.test_exemples_fournis) ... ok
+test_expressions_arithmetiques (tests.test_algomini.TestProgrammesValides.test_expressions_arithmetiques) ... ok
+test_portees_imbriquees (tests.test_algomini.TestProgrammesValides.test_portees_imbriquees) ... ok
+test_priorite_des_operateurs (tests.test_algomini.TestProgrammesValides.test_priorite_des_operateurs) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.005s
+
+OK

@@ -1,0 +1,13 @@
+var age : entier = 20;
+var nom : chaine = "Ali";
+var taux : reel = 1.5;
+
+total = age + 1;            // variable non déclarée
+age = "vingt";              // type incompatible
+var age : reel;             // déjà déclarée
+si (age) { write("x"); }   // condition non booléenne
+write(nom + age);          // chaine + entier
+write(taux % 2);           // % sur un reel
+write(10 / 0);             // division par zéro
+var b : booleen = non 5;    // 'non' sur un entier
+read(inconnue);             // variable non déclarée

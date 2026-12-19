@@ -1,0 +1,6 @@
+var x : entier = 5
+x = = 3;
+si (x > 2 {
+    write("ok");
+}
+var : entier;

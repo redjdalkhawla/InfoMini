@@ -1,0 +1,10 @@
+// Somme des entiers de 1 à n, avec lecture clavier
+var n : entier;
+var somme : entier = 0;
+var k : entier = 1;
+read(n);
+tantque (k <= n) {
+    somme = somme + k;
+    k = k + 1;
+}
+write("La somme vaut ", somme);

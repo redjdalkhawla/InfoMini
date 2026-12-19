@@ -1,0 +1,29 @@
+// Programme InfoMini valide : factorielle, condition, types variés
+var n : entier;
+var fact : entier = 1;
+var i : entier = 1;
+var msg : chaine = "Resultat : ";
+
+write("Entrez un nombre :");
+read(n);
+
+tantque (i <= n) {
+    fact = fact * i;
+    i = i + 1;
+}
+
+si (fact > 100 et n != 0) {
+    write(msg, fact);
+} sinon si (fact > 10) {
+    write("moyen : ", fact);
+} sinon {
+    write("petit resultat : ", fact);
+}
+
+/* Types reel et booleen
+   (commentaire sur plusieurs lignes) */
+var pi : reel = 3.14;
+var rayon : reel = 2;
+var aire : reel = pi * rayon * rayon;
+var grand : booleen = aire > 10.5;
+write("Aire = ", aire, " grand = ", grand);

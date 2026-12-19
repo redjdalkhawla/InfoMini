@@ -1,0 +1,4 @@
+var x : entier = 5;
+var y : entier = x @ 2;
+var z : entier = x # 3;
+write("texte jamais ferme);
