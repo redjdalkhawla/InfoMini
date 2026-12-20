@@ -42,6 +42,6 @@ test_portees_imbriquees (tests.test_algomini.TestProgrammesValides.test_portees_
 test_priorite_des_operateurs (tests.test_algomini.TestProgrammesValides.test_priorite_des_operateurs) ... ok
 
 ----------------------------------------------------------------------
-Ran 42 tests in 0.005s
+Ran 42 tests in 0.015s
 
 OK
